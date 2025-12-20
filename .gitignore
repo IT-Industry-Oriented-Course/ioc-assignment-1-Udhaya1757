@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Audit logs and runtime files
+audit_log.json
+.DS_Store
+
+# Ignore README.md as requested
+README.md
+
+# Editor configs
+.vscode/
+.idea/
